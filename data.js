@@ -1,10 +1,10 @@
 // Written by fetch-sec.cjs from SEC EDGAR. Do not edit by hand.
 window.STRC_DATA = {
-  "usdReserve": 3700000000,
-  "usdCash": 813500000,
-  "usdAsOfISO": "2026-12-06",
-  "usdAsOf": "6-Dec-2026",
-  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
-  "filed": "2026-12-07",
-  "fetchedAt": "2026-12-13T21:28:58.455Z"
+  "usdReserve": 3680000000,
+  "usdCash": 847400000,
+  "usdAsOfISO": "2026-12-13",
+  "usdAsOf": "13-Dec-2026",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
+  "filed": "2026-12-14",
+  "fetchedAt": "2026-12-14T13:59:00.795Z"
 };
