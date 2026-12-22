@@ -6,5 +6,5 @@ window.STRC_DATA = {
   "usdAsOf": "20-Dec-2026",
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm",
   "filed": "2026-12-21",
-  "fetchedAt": "2026-12-22T00:31:26.663Z"
+  "fetchedAt": "2026-12-22T13:57:07.703Z"
 };
